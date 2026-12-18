@@ -56,4 +56,4 @@ All projects have full code, wiring diagrams, and READMEs.
 
 ---
 
-By Maruthi R M — EC Simplified · [YouTube](https://youtube.com/@ec-simplified)
+By Maruthi R M — EC Simplified · [YouTube](https://www.youtube.com/@ECSimplifiedKannada)
